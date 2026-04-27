@@ -1,37 +1,35 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Services - Autotech of Oxnard</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="shortcut icon" href="/favicon.ico" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-  <link rel="manifest" href="/site.webmanifest" />
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <meta name="description" content="Full-service auto repair at Auto Tech in Oxnard, CA. Smog checks, oil changes, brakes, engine repair, A/C, diagnostics, and more.">
+  <title>Services - Auto Tech Smog &amp; Repair</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" href="/favicon-96x96.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CRV1RDNHVW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-CRV1RDNHVW');
+  </script>
 </head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-CRV1RDNHVW"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-CRV1RDNHVW');
-</script>
 <body>
- <div class="topnav">
-   <div class="logo">
-      <img src="/images/logoauto-removebg-preview.png" alt="Auto Tech Logo">
-      Auto Tech Smog & Repair
-      <a href="tel:8059881923" class="call-btn">
-  📞 Call Us Now
-</a>
 
+  <!-- Navigation -->
+  <div class="topnav">
+    <div class="logo">
+      <img src="/images/logoauto-removebg-preview.png" alt="Auto Tech Logo">
+      Auto Tech Smog &amp; Repair
+      <a href="tel:8059881923" class="call-btn">&#128222; Call Us Now</a>
     </div>
-    
     <div class="nav-links">
       <a href="/index.html">Home</a>
       <a class="active" href="/services.html">Services</a>
@@ -42,8 +40,16 @@
     </div>
   </div>
 
-  <div class="services-section">
-    <h1>Our Services</h1>
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <h1>Our Services</h1>
+      <p>Quality repairs for all makes and models - backed by ASE-certified technicians</p>
+    </div>
+  </section>
+
+  <!-- Services Grid -->
+  <section class="services-section">
     <div class="services-grid">
 
       <div class="service-card">
@@ -107,8 +113,10 @@
       </div>
 
     </div>
-  </div>
+    <a href="tel:8059881923" class="btn-primary" style="margin-top: 8px;">Call to Schedule &rarr;</a>
+  </section>
 
+  <!-- Footer -->
   <footer class="site-footer" id="contact">
     <div class="footer-container">
       <div class="footer-section">
@@ -117,36 +125,20 @@
         <p><strong>Email:</strong> <a href="mailto:autotechofoxnard@gmail.com">autotechofoxnard@gmail.com</a></p>
         <p><strong>Address:</strong> 2872 E Vineyard Ave, Oxnard, CA 93036</p>
       </div>
-
       <div class="footer-section">
         <h3>Follow Us</h3>
         <div class="social-icons">
           <a href="mailto:autotechofoxnard@gmail.com"><img src="/images/Gmail-Logo.png" alt="Gmail"></a>
-          <a href="https://www.instagram.com/Autotechoxnard/"><img src="/images/instagram-logo.png" alt="Instagram"></a>
+          <a href="https://www.instagram.com/Autotechoxnard/" target="_blank" rel="noopener"><img src="/images/instagram-logo.png" alt="Instagram"></a>
         </div>
       </div>
     </div>
-
-    <div class="smog-badge" style="display: flex; justify-content: center; align-items: center; gap: 40px; margin: 20px 0;">
-      <img 
-        src="/images/2248.gif" 
-        alt="State of California Licensed Smog Check - STAR Certified" 
-        style="max-width: 120px; width: 100%; height: auto;"  
-        loading="lazy"
-      >
-
-      <img
-        src="/images/snap.jpg"
-        alt="Snap Financing logo"
-        style="max-width: 120px; width: 100%; height: auto;" 
-      >
-
-      <img
-        src="/images/ASE logo.png"
-        alt="ASE logo"
-        style="max-width: 120px; width: 100%; height: auto;" 
-      >
+    <div class="smog-badge">
+      <img src="/images/2248.gif" alt="State of California STAR Certified Smog Station" loading="lazy">
+      <img src="/images/snap.jpg" alt="Snap Financing">
+      <img src="/images/ASE logo.png" alt="ASE Certified">
     </div>
+    <p class="footer-bottom">&copy; 2025 Auto Tech Smog &amp; Repair - Oxnard, CA</p>
   </footer>
 
 </body>
