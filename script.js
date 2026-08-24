@@ -7,10 +7,30 @@
 
   const closeBtn = document.getElementById('popupClose');
   const closeBtnBottom = document.getElementById('popupCloseBottom');
+  const reelFrame = document.getElementById('popupReelFrame');
+  const igLink = document.getElementById('popupIgLink');
+
+  // Instagram reels to rotate through - add new ones here
+  const REELS = [
+    'DXiAAQMkhFP',
+    'DZao_ZEy8lY'
+  ];
+
+  // Pick the next reel in the rotation, remembered across visits
+  function nextReel() {
+    let i = parseInt(localStorage.getItem('promoReelIndex'), 10);
+    if (isNaN(i) || i < 0 || i >= REELS.length) i = 0;
+    const id = REELS[i];
+    localStorage.setItem('promoReelIndex', (i + 1) % REELS.length);
+    return id;
+  }
 
   // Show once per session
   if (!sessionStorage.getItem('promoShown')) {
     setTimeout(() => {
+      const id = nextReel();
+      if (reelFrame) reelFrame.src = 'https://www.instagram.com/reel/' + id + '/embed/';
+      if (igLink) igLink.href = 'https://www.instagram.com/reel/' + id + '/';
       overlay.classList.add('active');
       sessionStorage.setItem('promoShown', '1');
     }, 900);

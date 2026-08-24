@@ -2,24 +2,25 @@
    CSS CUSTOM PROPERTIES
    ===================== */
 :root {
-  --blue-dark:  #002366;
-  --blue-mid:   #004aad;
-  --blue-light: #0073e6;
-  --gold:       #ffd700;
-  --cyan:       #00c2ff;
-  --orange:     #f5a623;
-  --bg-base:    #f4f6fb;
-  --bg-subtle:  #f9f9f9;
-  --bg-gray:    #efefef;
-  --text-dark:  #1a1a2e;
-  --text-mid:   #444;
-  --text-muted: #777;
+  --blue-dark:  #13284a;
+  --blue-mid:   #1e4d82;
+  --blue-light: #3178b5;
+  --gold:       #eeb04a;
+  --cyan:       #c9722e;
+  --orange:     #d9720f;
+  --bg-base:    #faf8f4;
+  --bg-subtle:  #fbf9f5;
+  --bg-gray:    #f1ede6;
+  --text-dark:  #1c2126;
+  --text-mid:   #474e57;
+  --text-muted: #767c85;
   --radius-sm:  8px;
   --radius:     12px;
   --shadow:     0 4px 14px rgba(0,0,0,0.07);
   --shadow-md:  0 6px 20px rgba(0,0,0,0.11);
   --shadow-lg:  0 10px 30px rgba(0,0,0,0.16);
   --transition: 0.25s ease;
+  --font-heading: 'Bitter', 'Poppins', serif;
 }
 
 /* ==================
@@ -58,7 +59,8 @@ body {
 .logo {
   display: flex;
   align-items: center;
-  font-size: 1.35rem;
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
   font-weight: 700;
   color: white;
   gap: 10px;
@@ -67,7 +69,7 @@ body {
 }
 
 .logo img {
-  height: 58px;
+  height: 64px;
 }
 
 .nav-links {
@@ -152,6 +154,7 @@ body {
 }
 
 .page-hero h1 {
+  font-family: var(--font-heading);
   font-size: 2.6rem;
   font-weight: 700;
   margin-bottom: 12px;
@@ -199,7 +202,8 @@ body {
 }
 
 .hero h1 {
-  font-size: 3rem;
+  font-family: var(--font-heading);
+  font-size: 2.9rem;
   font-weight: 700;
   line-height: 1.15;
   margin-bottom: 16px;
@@ -269,13 +273,13 @@ body {
 
 .hero-book {
   background: var(--orange);
-  color: #111;
+  color: white;
   border: 2px solid var(--orange);
 }
 
 .hero-book:hover {
-  background: #ffba4a;
-  border-color: #ffba4a;
+  background: #e8891f;
+  border-color: #e8891f;
   transform: translateY(-2px);
 }
 
@@ -290,28 +294,26 @@ body {
 }
 
 .stats-grid {
-  display: flex;
-  justify-content: center;
-  align-items: stretch;
-  gap: 0;
-  max-width: 860px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px;
+  max-width: 980px;
   margin: 0 auto;
-  flex-wrap: wrap;
 }
 
 .stat-item {
   text-align: center;
-  padding: 10px 36px;
-  border-right: 1px solid #e8ecf4;
-  flex: 1 1 160px;
+  padding: 10px 20px;
+  border-left: 1px solid #e8ecf4;
 }
 
-.stat-item:last-child {
-  border-right: none;
+.stat-item:first-child {
+  border-left: none;
 }
 
 .stat-number {
-  font-size: 2rem;
+  font-family: var(--font-heading);
+  font-size: 1.85rem;
   font-weight: 700;
   color: var(--blue-dark);
   line-height: 1;
@@ -349,6 +351,7 @@ body {
 }
 
 .about-info h2 {
+  font-family: var(--font-heading);
   font-size: 2rem;
   font-weight: 700;
   margin-bottom: 20px;
@@ -397,6 +400,7 @@ body {
 
 .services-section h1,
 .services-section h2 {
+  font-family: var(--font-heading);
   font-size: 2rem;
   font-weight: 700;
   color: var(--blue-dark);
@@ -446,8 +450,9 @@ body {
 }
 
 .service-card h3 {
+  font-family: var(--font-heading);
   font-size: 1rem;
-  font-weight: 600;
+  font-weight: 700;
   color: var(--blue-dark);
   margin: 0;
 }
@@ -511,6 +516,7 @@ body {
 }
 
 .reviews-container h2 {
+  font-family: var(--font-heading);
   font-size: 2rem;
   font-weight: 700;
   margin-bottom: 12px;
@@ -568,6 +574,7 @@ body {
 }
 
 .hours-container h2 {
+  font-family: var(--font-heading);
   font-size: 2rem;
   font-weight: 700;
   color: var(--blue-dark);
@@ -611,6 +618,7 @@ body {
 }
 
 .deal-section > h2 {
+  font-family: var(--font-heading);
   font-size: 2rem;
   font-weight: 700;
   color: var(--blue-dark);
@@ -652,6 +660,7 @@ body {
 }
 
 .deal-coupon h1 {
+  font-family: var(--font-heading);
   font-size: 3.2rem;
   font-weight: 700;
   color: var(--blue-dark);
@@ -660,6 +669,7 @@ body {
 }
 
 .deal-coupon h2 {
+  font-family: var(--font-heading);
   font-size: 1.35rem;
   font-weight: 600;
   color: var(--text-mid);
@@ -775,6 +785,7 @@ body {
 }
 
 .contact-form h2 {
+  font-family: var(--font-heading);
   font-size: 1.5rem;
   font-weight: 700;
   color: var(--blue-dark);
@@ -892,6 +903,7 @@ body {
 }
 
 .point h3 {
+  font-family: var(--font-heading);
   font-size: 1.15rem;
   font-weight: 700;
   margin-bottom: 12px;
@@ -1086,6 +1098,14 @@ body {
   opacity: 1;
 }
 
+.footer-tagline {
+  text-align: center;
+  font-size: 0.92rem;
+  color: rgba(255,255,255,0.72);
+  font-style: italic;
+  margin-top: 6px;
+}
+
 .footer-bottom {
   text-align: center;
   margin-top: 20px;
@@ -1147,7 +1167,7 @@ body {
     gap: 8px;
   }
 
-  .logo img { height: 42px; }
+  .logo img { height: 48px; }
 
   .nav-links {
     flex-wrap: wrap;
@@ -1199,17 +1219,16 @@ body {
   }
 
   /* Stats bar */
-  .stats-grid { gap: 0; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 0; }
   .stat-item {
-    padding: 10px 16px;
-    border-right: none;
+    padding: 12px 10px;
+    border-left: none;
     border-bottom: 1px solid #e8ecf4;
-    flex: 1 1 48%;
   }
   .stat-item:nth-child(odd) { border-right: 1px solid #e8ecf4; }
-  .stat-item:last-child,
-  .stat-item:nth-last-child(-n+2):nth-child(odd) { border-bottom: none; }
-  .stat-number { font-size: 1.65rem; }
+  .stat-item:last-child { border-bottom: none; }
+  .stat-item:nth-last-child(1):nth-child(odd) { grid-column: 1 / -1; border-right: none; }
+  .stat-number { font-size: 1.5rem; }
 
   /* Page hero */
   .page-hero { padding: 50px 20px 40px; }
@@ -1279,11 +1298,12 @@ body {
   body { padding-top: 120px; }
   .nav-links a { font-size: 0.65rem; padding: 4px 5px; }
   .logo { font-size: 0.82rem; }
-  .logo img { height: 36px; }
+  .logo img { height: 40px; }
   .services-grid { grid-template-columns: 1fr; }
   .hero h1 { font-size: 1.5rem; }
   .hero p  { font-size: 0.88rem; }
-  .stat-item { flex: 1 1 100%; border-right: none !important; }
+  .stats-grid { grid-template-columns: 1fr; }
+  .stat-item { grid-column: 1 / -1; border-right: none !important; }
 }
 
 /* ==================
@@ -1389,6 +1409,7 @@ body {
 }
 
 .popup-header h3 {
+  font-family: var(--font-heading);
   font-size: 0.95rem;
   font-weight: 600;
   margin: 0;
