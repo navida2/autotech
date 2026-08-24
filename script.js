@@ -10,25 +10,26 @@
   const reelFrame = document.getElementById('popupReelFrame');
   const igLink = document.getElementById('popupIgLink');
 
-  // Instagram reels to rotate through - add new ones here
+  // Instagram reels to pick randomly from - add new ones here
   const REELS = [
     'DXiAAQMkhFP',
     'DZao_ZEy8lY'
   ];
 
-  // Pick the next reel in the rotation, remembered across visits
-  function nextReel() {
-    let i = parseInt(localStorage.getItem('promoReelIndex'), 10);
-    if (isNaN(i) || i < 0 || i >= REELS.length) i = 0;
-    const id = REELS[i];
-    localStorage.setItem('promoReelIndex', (i + 1) % REELS.length);
+  // Pick a random reel, different from last time when possible
+  function randomReel() {
+    const last = localStorage.getItem('promoReelId');
+    let pool = REELS;
+    if (REELS.length > 1) pool = REELS.filter(id => id !== last);
+    const id = pool[Math.floor(Math.random() * pool.length)];
+    localStorage.setItem('promoReelId', id);
     return id;
   }
 
   // Show once per session
   if (!sessionStorage.getItem('promoShown')) {
     setTimeout(() => {
-      const id = nextReel();
+      const id = randomReel();
       if (reelFrame) reelFrame.src = 'https://www.instagram.com/reel/' + id + '/embed/';
       if (igLink) igLink.href = 'https://www.instagram.com/reel/' + id + '/';
       overlay.classList.add('active');
