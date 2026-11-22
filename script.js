@@ -1,12 +1,80 @@
 /* =========================
+   OPEN-NOW STATUS
+   Uses the shop's own time zone, so it is right wherever the visitor is.
+========================= */
+(function () {
+  const HOURS = { 0: null, 1: [8, 17], 2: [8, 17], 3: [8, 17], 4: [8, 17], 5: [8, 17], 6: [8, 14] };
+  const DAY = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  const statuses = document.querySelectorAll('[data-status]');
+  const hourRows = document.querySelectorAll('[data-hours] li');
+  if (!statuses.length && !hourRows.length) return;
+
+  const fmt = h => (h % 12 || 12) + (h < 12 ? ' AM' : ' PM');
+
+  function shopNow() {
+    const parts = new Intl.DateTimeFormat('en-US', {
+      timeZone: 'America/Los_Angeles', weekday: 'short', hour: 'numeric', minute: 'numeric', hour12: false
+    }).formatToParts(new Date());
+    const o = {};
+    parts.forEach(p => { o[p.type] = p.value; });
+    return { day: DAY.indexOf(o.weekday), hour: (+o.hour % 24) + (+o.minute) / 60 };
+  }
+
+  function nextOpen(day) {
+    for (let i = 1; i <= 7; i++) {
+      const d = (day + i) % 7;
+      if (HOURS[d]) return (i === 1 ? 'tomorrow' : DAY[d]) + ' ' + fmt(HOURS[d][0]);
+    }
+  }
+
+  function update() {
+    const t = shopNow();
+    const h = HOURS[t.day];
+    const open = !!h && t.hour >= h[0] && t.hour < h[1];
+    let text;
+    if (open) text = 'Open now · closes ' + fmt(h[1]);
+    else if (h && t.hour < h[0]) text = 'Closed · opens ' + fmt(h[0]);
+    else text = 'Closed · opens ' + nextOpen(t.day);
+
+    statuses.forEach(el => {
+      el.classList.toggle('is-open', open);
+      el.querySelector('.status-text').textContent = text;
+    });
+    hourRows.forEach(li => {
+      li.classList.toggle('is-today', li.dataset.days.split(',').includes(String(t.day)));
+    });
+  }
+
+  update();
+  setInterval(update, 60000);
+})();
+
+/* =========================
+   MOBILE MENU
+========================= */
+(function () {
+  const nav = document.getElementById('topnav');
+  const btn = document.getElementById('menuBtn');
+  if (!nav || !btn) return;
+
+  btn.addEventListener('click', function () {
+    const open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    btn.querySelector('use').setAttribute('href', '/images/icons.svg#' + (open ? 'x' : 'menu'));
+  });
+})();
+
+/* =========================
    PROMO POPUP
+   Once per visit, and only after the visitor has scrolled past the hero,
+   so the first thing people see is the shop, not a modal.
 ========================= */
 (function () {
   const overlay = document.getElementById('promoPopup');
-  if (!overlay) return;
+  const hero = document.getElementById('hero');
+  if (!overlay || !hero) return;
 
-  const closeBtn = document.getElementById('popupClose');
-  const closeBtnBottom = document.getElementById('popupCloseBottom');
   const reelFrame = document.getElementById('popupReelFrame');
   const igLink = document.getElementById('popupIgLink');
 
@@ -16,65 +84,56 @@
     'DZao_ZEy8lY'
   ];
 
+  try { if (sessionStorage.getItem('promoShown')) return; } catch (e) {}
+
   // Pick a random reel, different from last time when possible
   function randomReel() {
-    const last = localStorage.getItem('promoReelId');
-    let pool = REELS;
-    if (REELS.length > 1) pool = REELS.filter(id => id !== last);
+    let last = null;
+    try { last = localStorage.getItem('promoReelId'); } catch (e) {}
+    const pool = REELS.length > 1 ? REELS.filter(id => id !== last) : REELS;
     const id = pool[Math.floor(Math.random() * pool.length)];
-    localStorage.setItem('promoReelId', id);
+    try { localStorage.setItem('promoReelId', id); } catch (e) {}
     return id;
   }
 
-  // Show once per session
-  if (!sessionStorage.getItem('promoShown')) {
-    setTimeout(() => {
-      const id = randomReel();
-      if (reelFrame) reelFrame.src = 'https://www.instagram.com/reel/' + id + '/embed/';
-      if (igLink) igLink.href = 'https://www.instagram.com/reel/' + id + '/';
+  let lastFocus = null;
+
+  function openPopup() {
+    try { sessionStorage.setItem('promoShown', '1'); } catch (e) {}
+    const id = randomReel();
+    reelFrame.src = 'https://www.instagram.com/reel/' + id + '/embed/';
+    igLink.href = 'https://www.instagram.com/reel/' + id + '/';
+    lastFocus = document.activeElement;
+    overlay.hidden = false;
+    requestAnimationFrame(function () {
       overlay.classList.add('active');
-      sessionStorage.setItem('promoShown', '1');
-    }, 900);
+      overlay.querySelector('.popup-close').focus();
+    });
+    document.addEventListener('keydown', onKey);
   }
 
   function closePopup() {
     overlay.classList.remove('active');
+    document.removeEventListener('keydown', onKey);
+    setTimeout(function () {
+      overlay.hidden = true;
+      reelFrame.src = 'about:blank';   // stops the video
+    }, 300);
+    if (lastFocus) lastFocus.focus();
   }
 
-  closeBtn.addEventListener('click', closePopup);
-  if (closeBtnBottom) closeBtnBottom.addEventListener('click', function (e) { e.preventDefault(); closePopup(); });
+  function onKey(e) { if (e.key === 'Escape') closePopup(); }
 
   overlay.addEventListener('click', function (e) {
-    if (e.target === overlay) closePopup();
+    if (e.target === overlay || e.target.closest('[data-close]')) closePopup();
   });
-
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') closePopup();
-  });
-})();
-
-/* =========================
-   SCROLL FADE-IN ANIMATIONS
-========================= */
-(function () {
-  const targets = document.querySelectorAll('.fade-in-up');
-  if (!targets.length) return;
 
   const observer = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (entry.isIntersecting) {
-        // Stagger children if the element has data-stagger
-        if (entry.target.dataset.stagger) {
-          Array.from(entry.target.children).forEach(function (child, i) {
-            child.style.transitionDelay = (i * 80) + 'ms';
-            child.classList.add('visible');
-          });
-        }
-        entry.target.classList.add('visible');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.12 });
-
-  targets.forEach(function (el) { observer.observe(el); });
+    const entry = entries[0];
+    if (!entry.isIntersecting && entry.boundingClientRect.bottom < 0) {
+      observer.disconnect();
+      openPopup();
+    }
+  });
+  observer.observe(hero);
 })();

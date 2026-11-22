@@ -5,7 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Auto Tech Smog & Repair - a family owned and operated auto shop in Oxnard, CA. STAR certified smog checks, ASE-certified technicians, and full auto repair services. 20+ years of experience.">
   <title>Auto Tech Smog & Repair - Family Owned Auto Shop in Oxnard, CA</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Bitter:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;600&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" type="image/png" href="/favicon-96x96.png">
@@ -31,210 +33,201 @@
 <body>
 
   <!-- Navigation -->
-  <div class="topnav">
-    <div class="logo">
-      <img src="/images/logoauto-removebg-preview.png" alt="Auto Tech Logo">
-      Auto Tech Smog &amp; Repair
-      <a href="tel:8059881923" class="call-btn">Call Us Now</a>
+  <header class="topnav on-dark" id="topnav">
+    <div class="wrap">
+      <a class="logo" href="/index.html">
+        <img src="/images/logoauto-removebg-preview.png" alt="" width="44" height="44">
+        <span>Auto Tech Smog &amp; Repair</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main">
+        <a aria-current="page" href="/index.html">Home</a>
+        <a href="/services.html">Services</a>
+        <a href="/smog.html">Smog</a>
+        <a href="/truck.html">Clean Truck Check</a>
+        <a href="/contact.html">Contact</a>
+        <a href="/special.html">Special Offers</a>
+      </nav>
+      <div class="nav-end">
+        <span class="status" data-status><span class="dot"></span><span class="status-text">Mon–Fri 8 AM–5 PM</span></span>
+        <a href="tel:8059881923" class="btn btn-light btn-sm"><svg class="icon icon-sm" aria-hidden="true"><use href="/images/icons.svg#phone"/></svg>Call us</a>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#menu"/></svg></button>
     </div>
-    <div class="nav-links">
-      <a class="active" href="/index.html">Home</a>
-      <a href="/services.html">Services</a>
-      <a href="/smog.html">Smog</a>
-      <a href="/truck.html">Clean Truck Check</a>
-      <a href="/contact.html">Contact</a>
-      <a href="/special.html">Special Offers</a>
-    </div>
-  </div>
+  </header>
 
   <!-- Hero -->
-  <section class="hero">
-    <div class="hero-overlay"></div>
-    <div class="hero-content">
-      <h1>Auto Tech Smog &amp; Repair in Oxnard, CA</h1>
-      <p>
-        Honest auto repair, diagnostics, and STAR certified smog checks from a
-        family owned shop that&rsquo;s been part of the Oxnard community for
-        over 20 years.
-      </p>
-      <a href="https://www.google.com/search?q=Auto+Tech+Smog+%26+Repair+Reviews"
-         target="_blank" rel="noopener" class="hero-rating">
-        &#11088;&#11088;&#11088;&#11088;&#11088;
-        <span>4.6 &star; &nbsp;Google Reviews</span>
-      </a>
-      <div class="hero-buttons">
-        <a href="tel:8059881923" class="hero-call">Call Now</a>
-        <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3tMew4-Xx1PrBWq_5hpeet3kzyon5jjxOlLIustRiNulAa8hkGm3tvKrdaL33B3f98LpLAB7VQ?gv=true"
-           target="_blank" rel="noopener" class="hero-book">
-          Book Appointment
-        </a>
+  <section class="hero" id="hero" aria-label="Introduction">
+    <div class="wrap">
+      <div class="hero-content">
+        <h1>Honest auto repair and smog checks in Oxnard</h1>
+        <p>A family owned shop on E Vineyard Ave with ASE-certified technicians and a STAR certified smog station, serving Oxnard drivers for over 20 years</p>
+        <div class="hero-actions">
+          <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3tMew4-Xx1PrBWq_5hpeet3kzyon5jjxOlLIustRiNulAa8hkGm3tvKrdaL33B3f98LpLAB7VQ?gv=true" target="_blank" rel="noopener" class="btn btn-primary"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#calendar"/></svg>Book an appointment</a>
+          <a href="tel:8059881923" class="btn btn-ghost"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#phone"/></svg>(805) 988-1923</a>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Stats Bar -->
-  <div class="stats-bar fade-in-up">
-    <div class="stats-grid">
-      <div class="stat-item">
-        <div class="stat-number">20+</div>
-        <div class="stat-label">Years in Business</div>
+  <!-- Facts -->
+  <div class="facts">
+    <div class="wrap">
+      <div class="fact">
+        <div class="fact-figure">20+</div>
+        <div class="fact-label">Years in business</div>
       </div>
-      <div class="stat-item">
-        <div class="stat-number">4.6&#9733;</div>
-        <div class="stat-label">Google Rating</div>
+      <a class="fact" href="https://www.google.com/search?q=Auto+Tech+Smog+%26+Repair+Reviews" target="_blank" rel="noopener">
+        <div class="fact-figure">4.6 <svg class="stars" viewBox="0 0 110 20" style="color:var(--text-3)" role="img" aria-label="4.6 out of 5 stars">
+            <defs><clipPath id="cliptext3"><rect width="101.2" height="20"/></clipPath>
+            <path id="startext3" d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></defs>
+            <g fill="currentColor" opacity="0.28"><use href="#startext3"/><use href="#startext3" x="22.5"/><use href="#startext3" x="45"/><use href="#startext3" x="67.5"/><use href="#startext3" x="90"/></g>
+            <g fill="#eeb04a" clip-path="url(#cliptext3)"><use href="#startext3"/><use href="#startext3" x="22.5"/><use href="#startext3" x="45"/><use href="#startext3" x="67.5"/><use href="#startext3" x="90"/></g>
+          </svg></div>
+        <div class="fact-label">Google rating</div>
+      </a>
+      <div class="fact">
+        <div class="fact-figure"><img src="/images/2248.gif" alt="" height="40"></div>
+        <div class="fact-label">STAR certified smog station</div>
       </div>
-      <div class="stat-item">
-        <div class="stat-number">STAR</div>
-        <div class="stat-label">Certified Station</div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-number">ASE</div>
-        <div class="stat-label">Certified Technicians</div>
+      <div class="fact">
+        <div class="fact-figure"><img src="/images/ASE logo.png" alt="" height="40"></div>
+        <div class="fact-label">ASE-certified technicians</div>
       </div>
     </div>
   </div>
 
-  <!-- About Section -->
-  <section class="about-section fade-in-up">
-    <div class="about-container">
-      <div class="about-info">
-        <h2>About Us</h2>
-        <p>
-          <strong>Auto Tech Smog &amp; Repair</strong> is a family owned and operated
-          auto shop, proud to have served Oxnard drivers for over
-          <strong>20 years</strong>. We&rsquo;re a small, local business - not a chain -
-          and we treat every car that comes through our doors, and every customer
-          who owns one, like part of the family.
-        </p>
-        <p>
-          Our team of <strong>ASE-certified technicians</strong> and our
-          <strong>STAR Certified Smog Station</strong> designation mean you get the
-          same expertise as the big shops, with the honesty and personal attention
-          only a family business can offer.
-        </p>
-        <p>
-          From routine oil changes to complex engine repairs, we explain what your
-          vehicle actually needs - nothing more - and stand behind every job at a
-          fair, competitive price. Building long-term relationships with our
-          neighbors is what keeps our doors open.
-        </p>
+  <!-- About -->
+  <section class="about">
+    <div class="wrap">
+      <div>
+        <h2>About us</h2>
+        <p><strong>Auto Tech Smog &amp; Repair</strong> is a family owned and operated auto shop, proud to have served Oxnard drivers for over 20 years. We’re a small, local business, not a chain, and we treat every car that comes through our doors, and every customer who owns one, like part of the family.</p>
+        <p>Our team of <strong>ASE-certified technicians</strong> and our <strong>STAR Certified Smog Station</strong> designation mean you get the same expertise as the big shops, with the honesty and personal attention only a family business can offer.</p>
+        <p>From routine oil changes to complex engine repairs, we explain what your vehicle actually needs, nothing more, and stand behind every job at a fair, competitive price. Building long-term relationships with our neighbors is what keeps our doors open.</p>
       </div>
-      <div class="about-image">
-        <img src="/images/ASE logo.png" alt="ASE Certified">
-        <img src="/images/2248.gif" alt="STAR Smog Certified">
+      <div class="creds">
+        <div class="cred">
+          <img src="/images/ASE logo.png" alt="ASE Certified" width="64" height="64">
+          <div><b>ASE certified</b><span>National certification for our technicians</span></div>
+        </div>
+        <div class="cred">
+          <img src="/images/2248.gif" alt="State of California STAR Certified Smog Station" width="64" height="64">
+          <div><b>STAR certified smog station</b><span>Licensed by the State of California</span></div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Services Preview -->
-  <section class="services-section fade-in-up">
-    <h2>Our Services</h2>
-    <p class="section-subtitle">Quality repairs for all makes and models</p>
-    <div class="services-grid">
-      <a href="/services.html" class="service-card">
-        <img src="/images/smog check image.jpg" alt="Smog Check">
-        <h3>Smog Check</h3>
-      </a>
-      <a href="/services.html" class="service-card">
-        <img src="/images/oil change.jpeg" alt="Oil Change">
-        <h3>Oil Change</h3>
-      </a>
-      <a href="/services.html" class="service-card">
-        <img src="/images/brake image.avif" alt="Brakes">
-        <h3>Brakes</h3>
-      </a>
-      <a href="/services.html" class="service-card">
-        <img src="/images/engine repair.jpeg" alt="Engine Repair">
-        <h3>Engine Repair</h3>
-      </a>
-      <a href="/services.html" class="service-card">
-        <img src="/images/ac image.jpg" alt="A/C Service">
-        <h3>A/C Service</h3>
-      </a>
-      <a href="/services.html" class="service-card">
-        <img src="/images/diagnostic image.avif" alt="Diagnostics">
-        <h3>Diagnostics</h3>
-      </a>
+  <!-- Services -->
+  <section class="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>Our services</h2>
+          <p>Quality repairs for all makes and models</p>
+        </div>
+        <a class="link-arrow" href="/services.html">View all services <svg class="icon" aria-hidden="true"><use href="/images/icons.svg#arrow"/></svg></a>
+      </div>
+      <div class="services-grid">
+        <a class="service-card" href="/services.html"><img src="/images/smog check image.jpg" alt="" loading="lazy"><h3>Smog check <svg class="icon" aria-hidden="true"><use href="/images/icons.svg#arrow"/></svg></h3></a>
+        <a class="service-card" href="/services.html"><img src="/images/oil change.jpeg" alt="" loading="lazy"><h3>Oil change <svg class="icon" aria-hidden="true"><use href="/images/icons.svg#arrow"/></svg></h3></a>
+        <a class="service-card" href="/services.html"><img src="/images/brake image.avif" alt="" loading="lazy"><h3>Brakes <svg class="icon" aria-hidden="true"><use href="/images/icons.svg#arrow"/></svg></h3></a>
+        <a class="service-card" href="/services.html"><img src="/images/engine repair.jpeg" alt="" loading="lazy"><h3>Engine repair <svg class="icon" aria-hidden="true"><use href="/images/icons.svg#arrow"/></svg></h3></a>
+        <a class="service-card" href="/services.html"><img src="/images/ac image.jpg" alt="" loading="lazy"><h3>A/C service <svg class="icon" aria-hidden="true"><use href="/images/icons.svg#arrow"/></svg></h3></a>
+        <a class="service-card" href="/services.html"><img src="/images/diagnostic image.avif" alt="" loading="lazy"><h3>Diagnostics <svg class="icon" aria-hidden="true"><use href="/images/icons.svg#arrow"/></svg></h3></a>
+      </div>
     </div>
-    <a href="/services.html" class="btn-outline">View All Services &rarr;</a>
   </section>
 
   <!-- Reviews -->
-  <section class="reviews-section">
-    <div class="reviews-container">
-      <h2>What Our Customers Say</h2>
-      <p>Real reviews from real neighbors we&rsquo;ve had the pleasure of serving.</p>
-      <div class="rating-image">
-        <img src="/images/4.6_rating-removebg-preview.png" alt="Google 4.6 star rating">
+  <section class="reviews on-dark">
+    <div class="wrap">
+      <div>
+        <h2>What our customers say</h2>
+        <p>Real reviews from real neighbors we’ve had the pleasure of serving</p>
       </div>
-      <a href="https://www.google.com/search?q=Auto+Tech+Smog+%26+Repair+Reviews"
-         target="_blank" rel="noopener" class="reviews-button">
-        Read Our Reviews on Google
-      </a>
+      <div class="score">
+        <div class="score-num">4.6</div>
+        <div class="score-meta">
+          <svg class="stars" viewBox="0 0 110 20" style="color:var(--on-dark)" role="img" aria-label="4.6 out of 5 stars">
+            <defs><clipPath id="clipondark"><rect width="101.2" height="20"/></clipPath>
+            <path id="starondark" d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></defs>
+            <g fill="currentColor" opacity="0.28"><use href="#starondark"/><use href="#starondark" x="22.5"/><use href="#starondark" x="45"/><use href="#starondark" x="67.5"/><use href="#starondark" x="90"/></g>
+            <g fill="#eeb04a" clip-path="url(#clipondark)"><use href="#starondark"/><use href="#starondark" x="22.5"/><use href="#starondark" x="45"/><use href="#starondark" x="67.5"/><use href="#starondark" x="90"/></g>
+          </svg>
+          <span>Google rating</span>
+        </div>
+        <a href="https://www.google.com/search?q=Auto+Tech+Smog+%26+Repair+Reviews" target="_blank" rel="noopener" class="btn btn-light">Read our reviews on Google <svg class="icon icon-sm" aria-hidden="true"><use href="/images/icons.svg#external"/></svg></a>
+      </div>
     </div>
   </section>
 
   <!-- Hours -->
-  <section class="hours-section">
-    <div class="hours-container">
-      <h2>Hours of Operation</h2>
-      <ul class="hours-list">
-        <li><strong>Monday - Friday:</strong> 8:00 AM - 5:00 PM</li>
-        <li><strong>Saturday:</strong> 8:00 AM - 2:00 PM</li>
-        <li><strong>Sunday:</strong> Closed</li>
-      </ul>
+  <section class="hours">
+    <div class="wrap">
+      <div>
+        <h2>Hours of operation</h2>
+        <span class="status" data-status><span class="dot"></span><span class="status-text">Mon–Fri 8 AM–5 PM, Sat 8 AM–2 PM</span></span>
+        <div class="address"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#pin"/></svg><span>2872 E Vineyard Ave<br>Oxnard, CA 93036<br><a href="tel:8059881923">(805) 988-1923</a></span></div>
+      </div>
+      <div class="ticket">
+        <div class="ticket-head"><span>Auto Tech Smog &amp; Repair</span><span>Shop hours</span></div>
+        <ul data-hours>
+          <li data-days="1,2,3,4,5"><span>Monday – Friday</span><span>8:00 AM – 5:00 PM</span></li>
+          <li data-days="6"><span>Saturday</span><span>8:00 AM – 2:00 PM</span></li>
+          <li data-days="0"><span>Sunday</span><span class="muted">Closed</span></li>
+        </ul>
+      </div>
     </div>
   </section>
 
   <!-- Footer -->
-  <footer class="site-footer home-footer" id="contact">
-    <div class="footer-container">
-      <div class="footer-section">
-        <h3>Contact</h3>
-        <p><strong>Phone:</strong> (805) 988-1923</p>
-        <p><strong>Email:</strong> <a href="mailto:autotechofoxnard@gmail.com">autotechofoxnard@gmail.com</a></p>
-        <p><strong>Address:</strong> 2872 E Vineyard Ave, Oxnard, CA 93036</p>
+  <footer class="site-footer" id="contact">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="logo" href="/index.html"><img src="/images/logoauto-removebg-preview.png" alt="" width="44" height="44"><span>Auto Tech Smog &amp; Repair</span></a>
+          <p>Family owned and operated, proudly serving Oxnard for over 20 years</p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul class="footer-list">
+            <li><a href="tel:8059881923"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#phone"/></svg>(805) 988-1923</a></li>
+            <li><a href="mailto:autotechofoxnard@gmail.com"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#mail"/></svg>autotechofoxnard@gmail.com</a></li>
+            <li><span><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#pin"/></svg>2872 E Vineyard Ave, Oxnard, CA 93036</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Follow us</h3>
+          <ul class="footer-list">
+            <li><a href="https://www.instagram.com/Autotechoxnard/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#instagram"/></svg>@autotechoxnard</a></li>
+          </ul>
+        </div>
       </div>
-      <div class="footer-section">
-        <h3>Follow Us</h3>
-        <div class="social-icons">
-          <a href="mailto:autotechofoxnard@gmail.com"><img src="/images/Gmail-Logo.png" alt="Gmail"></a>
-          <a href="https://www.instagram.com/Autotechoxnard/" target="_blank" rel="noopener"><img src="/images/instagram-logo.png" alt="Instagram"></a>
+      <div class="footer-bottom">
+        <span>© 2025 Auto Tech Smog &amp; Repair, Oxnard, CA</span>
+        <div class="badges">
+          <img src="/images/2248.gif" alt="State of California STAR Certified Smog Station" loading="lazy">
+          <img src="/images/snap.jpg" alt="Snap Financing" loading="lazy">
+          <img src="/images/ASE logo.png" alt="ASE Certified" loading="lazy">
         </div>
       </div>
     </div>
-    <div class="smog-badge">
-      <img src="/images/2248.gif" alt="State of California STAR Certified Smog Station" loading="lazy">
-      <img src="/images/snap.jpg" alt="Snap Financing">
-      <img src="/images/ASE logo.png" alt="ASE Certified">
-    </div>
-    <p class="footer-tagline">Family owned &amp; operated, proudly serving Oxnard for over 20 years.</p>
-    <p class="footer-bottom">&copy; 2025 Auto Tech Smog &amp; Repair - Oxnard, CA</p>
   </footer>
 
-  <!-- Promo Popup -->
-  <div class="popup-overlay" id="promoPopup" role="dialog" aria-modal="true" aria-label="Instagram Reel">
+  <!-- Instagram popup: opens once per visit, after the visitor scrolls past the hero -->
+  <div class="popup-overlay" id="promoPopup" role="dialog" aria-modal="true" aria-labelledby="popupTitle" hidden>
     <div class="popup-modal">
-      <button class="popup-close" id="popupClose" aria-label="Close">&times;</button>
       <div class="popup-header">
-        <h3>Auto Tech Smog &amp; Repair</h3>
-        <p>Check us out on Instagram</p>
+        <div><b id="popupTitle">Auto Tech Smog &amp; Repair</b><span>Check us out on Instagram</span></div>
+        <button class="popup-close" data-close aria-label="Close"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#x"/></svg></button>
       </div>
       <div class="popup-reel">
-        <iframe
-          id="popupReelFrame"
-          src="https://www.instagram.com/reel/DXiAAQMkhFP/embed/"
-          scrolling="no"
-          allowtransparency="true"
-          allowfullscreen="true"
-          title="Auto Tech Instagram Reel">
-        </iframe>
+        <iframe id="popupReelFrame" scrolling="no" allowfullscreen title="Auto Tech Instagram reel"></iframe>
       </div>
       <div class="popup-footer">
-        <a href="https://www.instagram.com/reel/DXiAAQMkhFP/" target="_blank" rel="noopener" class="popup-ig-link" id="popupIgLink">
-          View on Instagram &#8599;
-        </a>
-        <a href="#" class="popup-close-link" id="popupCloseBottom">Close</a>
+        <a href="https://www.instagram.com/Autotechoxnard/" target="_blank" rel="noopener" id="popupIgLink"><svg class="icon icon-sm" aria-hidden="true"><use href="/images/icons.svg#instagram"/></svg>View on Instagram</a>
+        <button data-close>Close</button>
       </div>
     </div>
   </div>

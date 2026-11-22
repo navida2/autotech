@@ -5,7 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="STAR Certified smog checks from a family owned shop in Oxnard, CA. Fast, accurate testing for cars, trucks, SUVs, RVs, and older vehicles. $10 off coupon available.">
   <title>Smog Check - Auto Tech Smog &amp; Repair</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Bitter:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;600&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" type="image/png" href="/favicon-96x96.png">
@@ -25,133 +27,122 @@
 <body>
 
   <!-- Navigation -->
-  <div class="topnav">
-    <div class="logo">
-      <img src="/images/logoauto-removebg-preview.png" alt="Auto Tech Logo">
-      Auto Tech Smog &amp; Repair
-      <a href="tel:8059881923" class="call-btn">Call Us Now</a>
+  <header class="topnav on-dark" id="topnav">
+    <div class="wrap">
+      <a class="logo" href="/index.html">
+        <img src="/images/logoauto-removebg-preview.png" alt="" width="44" height="44">
+        <span>Auto Tech Smog &amp; Repair</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main">
+        <a href="/index.html">Home</a>
+        <a href="/services.html">Services</a>
+        <a aria-current="page" href="/smog.html">Smog</a>
+        <a href="/truck.html">Clean Truck Check</a>
+        <a href="/contact.html">Contact</a>
+        <a href="/special.html">Special Offers</a>
+      </nav>
+      <div class="nav-end">
+        <span class="status" data-status><span class="dot"></span><span class="status-text">Mon–Fri 8 AM–5 PM</span></span>
+        <a href="tel:8059881923" class="btn btn-light btn-sm"><svg class="icon icon-sm" aria-hidden="true"><use href="/images/icons.svg#phone"/></svg>Call us</a>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#menu"/></svg></button>
     </div>
-    <div class="nav-links">
-      <a href="/index.html">Home</a>
-      <a href="/services.html">Services</a>
-      <a class="active" href="/smog.html">Smog</a>
-      <a href="/truck.html">Clean Truck Check</a>
-      <a href="/contact.html">Contact</a>
-      <a href="/special.html">Special Offers</a>
-    </div>
-  </div>
+  </header>
 
-  <!-- Page Hero -->
+  <!-- Page header -->
   <section class="page-hero">
-    <div class="page-hero-content">
-      <h1>Smog Check Services</h1>
-      <p>STAR Certified station serving Oxnard - cars, trucks, SUVs, RVs, and older vehicles</p>
+    <div class="wrap">
+      <h1>Smog check services</h1>
+      <p>STAR certified station serving Oxnard: cars, trucks, SUVs, RVs and older vehicles</p>
     </div>
   </section>
 
-  <!-- Smog Info -->
-  <section class="smog-info">
-    <div class="smog-container">
-      <p>
-        At <strong>Auto Tech Smog &amp; Repair</strong>, we are a family owned
-        <strong>STAR Certified Smog Check &amp; Repair Station</strong>
-        with over 20 years of experience. Our licensed technicians
-        provide fast, accurate, and reliable smog testing for all
-        types of vehicles, including <strong>cars, trucks, SUVs, RVs,
-        and vehicles 1999 &amp; older</strong> - and we&rsquo;ll always give
-        you a straight answer about what a failed test means and what it
-        takes to fix it.
-      </p>
+  <!-- Smog info -->
+  <section>
+    <div class="wrap">
+      <p class="lead">At <strong>Auto Tech Smog &amp; Repair</strong>, we are a family owned <strong>STAR Certified Smog Check &amp; Repair Station</strong> with over 20 years of experience. Our licensed technicians provide fast, accurate and reliable smog testing for all types of vehicles, including <strong>cars, trucks, SUVs, RVs and vehicles 1999 and older</strong>, and we’ll always give you a straight answer about what a failed test means and what it takes to fix it.</p>
 
-      <div class="smog-points">
+      <div class="points">
         <div class="point">
-          <h3>Vehicles 2000 &amp; Newer</h3>
-          <p>
-            If your vehicle fails, instead of $60.00, we charge <strong>$51.75</strong> and give you
-            <strong>4 weeks to fix the issue</strong> with a free re-test.
-            Once it passes, the certificate is only <strong>$8.25</strong>.
-          </p>
+          <h3>Vehicles 2000 and newer</h3>
+          <p>If your vehicle fails, instead of $60.00 we charge <strong>$51.75</strong> and give you <strong>4 weeks to fix the issue</strong> with a free re-test. Once it passes, the certificate is only <strong>$8.25</strong>.</p>
         </div>
 
         <div class="point">
-          <h3>1999 &amp; Older Vehicles</h3>
-          <div class="smog-pricing">
-            <strong>Smog Pricing:</strong>
-            <ul>
-              <li>Vehicles <strong>1996-1999:</strong> <strong>$75.00</strong> (including certificate)</li>
-              <li>Vehicles <strong>1995 and older:</strong>
-                <ul>
-                  <li><strong>Trucks:</strong> $130 (including certificate)</li>
-                  <li><strong>Cars:</strong> $120 (including certificate)</li>
-                </ul>
-              </li>
-            </ul>
-          </div>
+          <h3>1999 and older vehicles</h3>
+          <ul class="price-list">
+            <li><span>1996–1999, including certificate</span><b>$75.00</b></li>
+            <li><span>1995 and older trucks, including certificate</span><b>$130.00</b></li>
+            <li><span>1995 and older cars, including certificate</span><b>$120.00</b></li>
+          </ul>
         </div>
 
         <div class="point">
-          <h3>Smog Check &amp; Repair</h3>
-          <p>
-            We provide smog testing for all vehicles and
-            <strong>full repair services</strong> for failed smogs.
-            Whether it&rsquo;s a quick test or a complete repair,
-            we&rsquo;ve got you covered.
-          </p>
+          <h3>Smog check and repair</h3>
+          <p>We provide smog testing for all vehicles and <strong>full repair services</strong> for failed smogs. Whether it’s a quick test or a complete repair, we’ve got you covered.</p>
         </div>
 
-        <div class="point rv-center">
-          <h3>RV &amp; Specialty Vehicles</h3>
-          <p>
-            Our shop also provides <strong>smog testing for RVs</strong> and
-            specialty vehicles, keeping you compliant with
-            California regulations.
-          </p>
+        <div class="point">
+          <h3>RV and specialty vehicles</h3>
+          <p>Our shop also provides <strong>smog testing for RVs</strong> and specialty vehicles, keeping you compliant with California regulations.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Smog Coupon -->
-  <section class="deal-section">
-    <h2>Limited-Time Offer</h2>
-    <p class="section-subtitle">Print or show on your phone at checkout</p>
-    <div class="deal-container">
-      <div class="deal-coupon">
-        <h1>$10 OFF</h1>
-        <h2>Smog Check</h2>
-        <p class="station">Auto Tech Smog &amp; Repair</p>
-        <p>2872 E Vineyard Ave, Oxnard, CA 93036</p>
-        <p><strong>(805) 988-1923</strong></p>
-        <p class="hours">Mon-Fri: 8AM-5PM &nbsp;|&nbsp; Sat: 8AM-2PM</p>
+  <!-- Smog coupon -->
+  <section class="deals">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Limited-time offer</h2>
+        <p>Print or show on your phone at checkout</p>
+      </div>
+      <div class="deal-container">
+        <div class="deal-coupon">
+          <div class="deal-amount">$10 off</div>
+          <h2>Smog check</h2>
+          <p class="deal-station">Auto Tech Smog &amp; Repair</p>
+          <p>2872 E Vineyard Ave, Oxnard, CA 93036</p>
+          <div class="deal-foot"><span>Mon–Fri 8 AM–5 PM · Sat 8 AM–2 PM</span><a href="tel:8059881923">(805) 988-1923</a></div>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- Footer -->
-  <footer class="site-footer home-footer" id="contact">
-    <div class="footer-container">
-      <div class="footer-section">
-        <h3>Contact</h3>
-        <p><strong>Phone:</strong> (805) 988-1923</p>
-        <p><strong>Email:</strong> <a href="mailto:autotechofoxnard@gmail.com">autotechofoxnard@gmail.com</a></p>
-        <p><strong>Address:</strong> 2872 E Vineyard Ave, Oxnard, CA 93036</p>
+  <footer class="site-footer" id="contact">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="logo" href="/index.html"><img src="/images/logoauto-removebg-preview.png" alt="" width="44" height="44"><span>Auto Tech Smog &amp; Repair</span></a>
+          <p>Family owned and operated, proudly serving Oxnard for over 20 years</p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul class="footer-list">
+            <li><a href="tel:8059881923"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#phone"/></svg>(805) 988-1923</a></li>
+            <li><a href="mailto:autotechofoxnard@gmail.com"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#mail"/></svg>autotechofoxnard@gmail.com</a></li>
+            <li><span><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#pin"/></svg>2872 E Vineyard Ave, Oxnard, CA 93036</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Follow us</h3>
+          <ul class="footer-list">
+            <li><a href="https://www.instagram.com/Autotechoxnard/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#instagram"/></svg>@autotechoxnard</a></li>
+          </ul>
+        </div>
       </div>
-      <div class="footer-section">
-        <h3>Follow Us</h3>
-        <div class="social-icons">
-          <a href="mailto:autotechofoxnard@gmail.com"><img src="/images/Gmail-Logo.png" alt="Gmail"></a>
-          <a href="https://www.instagram.com/Autotechoxnard/" target="_blank" rel="noopener"><img src="/images/instagram-logo.png" alt="Instagram"></a>
+      <div class="footer-bottom">
+        <span>© 2025 Auto Tech Smog &amp; Repair, Oxnard, CA</span>
+        <div class="badges">
+          <img src="/images/2248.gif" alt="State of California STAR Certified Smog Station" loading="lazy">
+          <img src="/images/snap.jpg" alt="Snap Financing" loading="lazy">
+          <img src="/images/ASE logo.png" alt="ASE Certified" loading="lazy">
         </div>
       </div>
     </div>
-    <div class="smog-badge">
-      <img src="/images/2248.gif" alt="State of California STAR Certified Smog Station" loading="lazy">
-      <img src="/images/snap.jpg" alt="Snap Financing">
-      <img src="/images/ASE logo.png" alt="ASE Certified">
-    </div>
-    <p class="footer-tagline">Family owned &amp; operated, proudly serving Oxnard for over 20 years.</p>
-    <p class="footer-bottom">&copy; 2025 Auto Tech Smog &amp; Repair - Oxnard, CA</p>
   </footer>
 
+  <script src="/script.js"></script>
 </body>
 </html>

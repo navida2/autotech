@@ -5,7 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Contact Auto Tech Smog & Repair, a family owned shop in Oxnard, CA. Call (805) 988-1923, send a message, or visit us at 2872 E Vineyard Ave.">
   <title>Contact Us - Auto Tech Smog &amp; Repair</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Bitter:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;600&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" type="image/png" href="/favicon-96x96.png">
@@ -25,98 +27,98 @@
 <body>
 
   <!-- Navigation -->
-  <div class="topnav">
-    <div class="logo">
-      <img src="/images/logoauto-removebg-preview.png" alt="Auto Tech Logo">
-      Auto Tech Smog &amp; Repair
-      <a href="tel:8059881923" class="call-btn">Call Us Now</a>
+  <header class="topnav on-dark" id="topnav">
+    <div class="wrap">
+      <a class="logo" href="/index.html">
+        <img src="/images/logoauto-removebg-preview.png" alt="" width="44" height="44">
+        <span>Auto Tech Smog &amp; Repair</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main">
+        <a href="/index.html">Home</a>
+        <a href="/services.html">Services</a>
+        <a href="/smog.html">Smog</a>
+        <a href="/truck.html">Clean Truck Check</a>
+        <a aria-current="page" href="/contact.html">Contact</a>
+        <a href="/special.html">Special Offers</a>
+      </nav>
+      <div class="nav-end">
+        <span class="status" data-status><span class="dot"></span><span class="status-text">Mon–Fri 8 AM–5 PM</span></span>
+        <a href="tel:8059881923" class="btn btn-light btn-sm"><svg class="icon icon-sm" aria-hidden="true"><use href="/images/icons.svg#phone"/></svg>Call us</a>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#menu"/></svg></button>
     </div>
-    <div class="nav-links">
-      <a href="/index.html">Home</a>
-      <a href="/services.html">Services</a>
-      <a href="/smog.html">Smog</a>
-      <a href="/truck.html">Clean Truck Check</a>
-      <a class="active" href="/contact.html">Contact</a>
-      <a href="/special.html">Special Offers</a>
-    </div>
-  </div>
+  </header>
 
-  <!-- Page Hero -->
+  <!-- Page header -->
   <section class="page-hero">
-    <div class="page-hero-content">
-      <h1>Contact Us</h1>
-      <p>We&rsquo;re here to help - reach out any time</p>
+    <div class="wrap">
+      <h1>Contact us</h1>
+      <p>Call, email or send a message, and we’ll get back to you</p>
     </div>
   </section>
 
-  <!-- Contact Content -->
-  <section class="contact-page">
-    <p class="intro">We&rsquo;d love to hear from you. As a family owned shop, we treat every customer like a neighbor - reach out using the info below or send us a quick message.</p>
+  <!-- Contact -->
+  <section>
+    <div class="wrap">
+      <p class="lead">We’d love to hear from you. As a family owned shop, we treat every customer like a neighbor. Reach out using the info below or send us a quick message.</p>
 
-    <div class="contact-grid">
-
-      <!-- Contact Info -->
-      <div class="contact-info">
-        <h2>Phone</h2>
-        <p><a href="tel:8059881923">(805) 988-1923</a></p>
-
-        <h2>Email</h2>
-        <p><a href="mailto:autotechofoxnard@gmail.com">autotechofoxnard@gmail.com</a></p>
-
-        <h2>Address</h2>
-        <p>2872 E Vineyard Ave<br>Oxnard, CA 93036</p>
-
-        <h2>Hours</h2>
-        <p>Mon-Fri: 8:00 AM - 5:00 PM<br>Saturday: 8:00 AM - 2:00 PM<br>Sunday: Closed</p>
-
-        <div class="map-container">
-          <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6597.16385217626!2d-119.17809815752105!3d34.233691862448495!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80e84c5ed4563303%3A0x39c555bda9525f2f!2sAuto%20Tech%20Smog%20%26%20Repair!5e0!3m2!1sen!2sus!4v1752530070029!5m2!1sen!2sus"
-            allowfullscreen loading="lazy" title="Auto Tech Smog & Repair location map">
-          </iframe>
+      <div class="contact-grid">
+        <div>
+          <ul class="contact-list">
+            <li><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#phone"/></svg><div><b>Phone</b><a href="tel:8059881923">(805) 988-1923</a></div></li>
+            <li><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#mail"/></svg><div><b>Email</b><a href="mailto:autotechofoxnard@gmail.com">autotechofoxnard@gmail.com</a></div></li>
+            <li><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#pin"/></svg><div><b>Address</b><span>2872 E Vineyard Ave, Oxnard, CA 93036</span></div></li>
+            <li><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#clock"/></svg><div><b>Hours</b><span>Mon–Fri 8:00 AM – 5:00 PM<br>Saturday 8:00 AM – 2:00 PM<br>Sunday closed</span></div></li>
+          </ul>
+          <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6597.16385217626!2d-119.17809815752105!3d34.233691862448495!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80e84c5ed4563303%3A0x39c555bda9525f2f!2sAuto%20Tech%20Smog%20%26%20Repair!5e0!3m2!1sen!2sus!4v1752530070029!5m2!1sen!2sus" allowfullscreen loading="lazy" title="Auto Tech Smog &amp; Repair location map"></iframe>
+          </div>
         </div>
+
+        <form action="https://formspree.io/f/mandbzyo" method="POST" class="contact-form">
+          <h2>Send us a message</h2>
+          <label for="email">Your email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="6" placeholder="Year, make and model, and what’s going on" required></textarea>
+          <button type="submit" class="btn btn-dark">Send message</button>
+        </form>
       </div>
-
-      <!-- Contact Form -->
-      <form action="https://formspree.io/f/mandbzyo" method="POST" class="contact-form">
-        <h2>Send Us a Message</h2>
-
-        <label for="email">Your Email</label>
-        <input type="email" id="email" name="email" placeholder="example@email.com" required>
-
-        <label for="message">Your Message</label>
-        <textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
-
-        <button type="submit">Send Message</button>
-      </form>
-
     </div>
   </section>
 
   <!-- Footer -->
   <footer class="site-footer" id="contact-footer">
-    <div class="footer-container">
-      <div class="footer-section">
-        <h3>Contact</h3>
-        <p><strong>Phone:</strong> (805) 988-1923</p>
-        <p><strong>Email:</strong> <a href="mailto:autotechofoxnard@gmail.com">autotechofoxnard@gmail.com</a></p>
-        <p><strong>Address:</strong> 2872 E Vineyard Ave, Oxnard, CA 93036</p>
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="logo" href="/index.html"><img src="/images/logoauto-removebg-preview.png" alt="" width="44" height="44"><span>Auto Tech Smog &amp; Repair</span></a>
+          <p>Family owned and operated, proudly serving Oxnard for over 20 years</p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul class="footer-list">
+            <li><a href="tel:8059881923"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#phone"/></svg>(805) 988-1923</a></li>
+            <li><a href="mailto:autotechofoxnard@gmail.com"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#mail"/></svg>autotechofoxnard@gmail.com</a></li>
+            <li><span><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#pin"/></svg>2872 E Vineyard Ave, Oxnard, CA 93036</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Follow us</h3>
+          <ul class="footer-list">
+            <li><a href="https://www.instagram.com/Autotechoxnard/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#instagram"/></svg>@autotechoxnard</a></li>
+          </ul>
+        </div>
       </div>
-      <div class="footer-section">
-        <h3>Follow Us</h3>
-        <div class="social-icons">
-          <a href="mailto:autotechofoxnard@gmail.com"><img src="/images/Gmail-Logo.png" alt="Gmail"></a>
-          <a href="https://www.instagram.com/Autotechoxnard/" target="_blank" rel="noopener"><img src="/images/instagram-logo.png" alt="Instagram"></a>
+      <div class="footer-bottom">
+        <span>© 2025 Auto Tech Smog &amp; Repair, Oxnard, CA</span>
+        <div class="badges">
+          <img src="/images/2248.gif" alt="State of California STAR Certified Smog Station" loading="lazy">
+          <img src="/images/snap.jpg" alt="Snap Financing" loading="lazy">
+          <img src="/images/ASE logo.png" alt="ASE Certified" loading="lazy">
         </div>
       </div>
     </div>
-    <div class="smog-badge">
-      <img src="/images/2248.gif" alt="State of California STAR Certified Smog Station" loading="lazy">
-      <img src="/images/snap.jpg" alt="Snap Financing">
-      <img src="/images/ASE logo.png" alt="ASE Certified">
-    </div>
-    <p class="footer-tagline">Family owned &amp; operated, proudly serving Oxnard for over 20 years.</p>
-    <p class="footer-bottom">&copy; 2025 Auto Tech Smog &amp; Repair - Oxnard, CA</p>
   </footer>
 
   <script src="/script.js"></script>

@@ -5,7 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Full-service auto repair at Auto Tech, a family owned shop in Oxnard, CA. Smog checks, oil changes, brakes, engine repair, A/C, diagnostics, and more.">
   <title>Services - Auto Tech Smog &amp; Repair</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Bitter:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;600&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" type="image/png" href="/favicon-96x96.png">
@@ -25,124 +27,95 @@
 <body>
 
   <!-- Navigation -->
-  <div class="topnav">
-    <div class="logo">
-      <img src="/images/logoauto-removebg-preview.png" alt="Auto Tech Logo">
-      Auto Tech Smog &amp; Repair
-      <a href="tel:8059881923" class="call-btn">Call Us Now</a>
+  <header class="topnav on-dark" id="topnav">
+    <div class="wrap">
+      <a class="logo" href="/index.html">
+        <img src="/images/logoauto-removebg-preview.png" alt="" width="44" height="44">
+        <span>Auto Tech Smog &amp; Repair</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main">
+        <a href="/index.html">Home</a>
+        <a aria-current="page" href="/services.html">Services</a>
+        <a href="/smog.html">Smog</a>
+        <a href="/truck.html">Clean Truck Check</a>
+        <a href="/contact.html">Contact</a>
+        <a href="/special.html">Special Offers</a>
+      </nav>
+      <div class="nav-end">
+        <span class="status" data-status><span class="dot"></span><span class="status-text">Mon–Fri 8 AM–5 PM</span></span>
+        <a href="tel:8059881923" class="btn btn-light btn-sm"><svg class="icon icon-sm" aria-hidden="true"><use href="/images/icons.svg#phone"/></svg>Call us</a>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#menu"/></svg></button>
     </div>
-    <div class="nav-links">
-      <a href="/index.html">Home</a>
-      <a class="active" href="/services.html">Services</a>
-      <a href="/smog.html">Smog</a>
-      <a href="/truck.html">Clean Truck Check</a>
-      <a href="/contact.html">Contact</a>
-      <a href="/special.html">Special Offers</a>
-    </div>
-  </div>
+  </header>
 
-  <!-- Page Hero -->
+  <!-- Page header -->
   <section class="page-hero">
-    <div class="page-hero-content">
-      <h1>Our Services</h1>
-      <p>Quality repairs for all makes and models - backed by ASE-certified technicians</p>
+    <div class="wrap">
+      <h1>Our services</h1>
+      <p>Quality repairs for all makes and models, backed by ASE-certified technicians</p>
     </div>
   </section>
 
-  <!-- Services Grid -->
-  <section class="services-section">
-    <p class="section-subtitle">As a family owned shop, we treat every vehicle like it's our own - honest diagnostics, fair prices, and work you can trust.</p>
-    <div class="services-grid">
-
-      <div class="service-card">
-        <img src="/images/smog check image.jpg" alt="Smog Check">
-        <h3>Smog Check</h3>
+  <!-- Services grid -->
+  <section>
+    <div class="wrap">
+      <p class="lead">As a family owned shop, we treat every vehicle like it’s our own: honest diagnostics, fair prices and work you can trust.</p>
+      <div class="services-grid is-full">
+        <div class="service-card"><img src="/images/smog check image.jpg" alt="" loading="lazy"><h3>Smog check</h3></div>
+        <div class="service-card"><img src="/images/ac image.jpg" alt="" loading="lazy"><h3>A/C service</h3></div>
+        <div class="service-card"><img src="/images/diagnostic image.avif" alt="" loading="lazy"><h3>Diagnostics</h3></div>
+        <div class="service-card"><img src="/images/fuel pump image.webp" alt="" loading="lazy"><h3>Fuel pump</h3></div>
+        <div class="service-card"><img src="/images/suspension image.jpg" alt="" loading="lazy"><h3>Suspension</h3></div>
+        <div class="service-card"><img src="/images/engine repair.jpeg" alt="" loading="lazy"><h3>Tune-ups</h3></div>
+        <div class="service-card"><img src="/images/tune up image.jpg" alt="" loading="lazy"><h3>Engine repair</h3></div>
+        <div class="service-card"><img src="/images/oil change.jpeg" alt="" loading="lazy"><h3>Oil change</h3></div>
+        <div class="service-card"><img src="/images/brake image.avif" alt="" loading="lazy"><h3>Brakes</h3></div>
+        <div class="service-card"><img src="/images/transmission.jpeg" alt="" loading="lazy"><h3>Transmission</h3></div>
+        <div class="service-card"><img src="/images/cooling.jpeg" alt="" loading="lazy"><h3>Cooling system</h3></div>
+        <div class="service-card"><img src="/images/electrical.jpg" alt="" loading="lazy"><h3>Electrical</h3></div>
       </div>
-
-      <div class="service-card">
-        <img src="/images/ac image.jpg" alt="A/C Service">
-        <h3>A/C Service</h3>
+      <div class="section-cta">
+        <a href="tel:8059881923" class="btn btn-primary"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#phone"/></svg>Call to schedule</a>
+        <p>Or <a class="link-arrow" style="display:inline-flex" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3tMew4-Xx1PrBWq_5hpeet3kzyon5jjxOlLIustRiNulAa8hkGm3tvKrdaL33B3f98LpLAB7VQ?gv=true" target="_blank" rel="noopener">book an appointment online</a></p>
       </div>
-
-      <div class="service-card">
-        <img src="/images/diagnostic image.avif" alt="Diagnostics">
-        <h3>Diagnostics</h3>
-      </div>
-
-      <div class="service-card">
-        <img src="/images/fuel pump image.webp" alt="Fuel Pump">
-        <h3>Fuel Pump</h3>
-      </div>
-
-      <div class="service-card">
-        <img src="/images/suspension image.jpg" alt="Suspension">
-        <h3>Suspension</h3>
-      </div>
-
-      <div class="service-card">
-        <img src="/images/engine repair.jpeg" alt="Tune Ups">
-        <h3>Tune Ups</h3>
-      </div>
-
-      <div class="service-card">
-        <img src="/images/tune up image.jpg" alt="Engine Repair">
-        <h3>Engine Repair</h3>
-      </div>
-
-      <div class="service-card">
-        <img src="/images/oil change.jpeg" alt="Oil Change">
-        <h3>Oil Change</h3>
-      </div>
-
-      <div class="service-card">
-        <img src="/images/brake image.avif" alt="Brakes">
-        <h3>Brakes</h3>
-      </div>
-
-      <div class="service-card">
-        <img src="/images/transmission.jpeg" alt="Transmission">
-        <h3>Transmission</h3>
-      </div>
-
-      <div class="service-card">
-        <img src="/images/cooling.jpeg" alt="Cooling System">
-        <h3>Cooling System</h3>
-      </div>
-
-      <div class="service-card">
-        <img src="/images/electrical.jpg" alt="Electrical">
-        <h3>Electrical</h3>
-      </div>
-
     </div>
-    <a href="tel:8059881923" class="btn-primary" style="margin-top: 8px;">Call to Schedule &rarr;</a>
   </section>
 
   <!-- Footer -->
   <footer class="site-footer" id="contact">
-    <div class="footer-container">
-      <div class="footer-section">
-        <h3>Contact</h3>
-        <p><strong>Phone:</strong> (805) 988-1923</p>
-        <p><strong>Email:</strong> <a href="mailto:autotechofoxnard@gmail.com">autotechofoxnard@gmail.com</a></p>
-        <p><strong>Address:</strong> 2872 E Vineyard Ave, Oxnard, CA 93036</p>
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="logo" href="/index.html"><img src="/images/logoauto-removebg-preview.png" alt="" width="44" height="44"><span>Auto Tech Smog &amp; Repair</span></a>
+          <p>Family owned and operated, proudly serving Oxnard for over 20 years</p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul class="footer-list">
+            <li><a href="tel:8059881923"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#phone"/></svg>(805) 988-1923</a></li>
+            <li><a href="mailto:autotechofoxnard@gmail.com"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#mail"/></svg>autotechofoxnard@gmail.com</a></li>
+            <li><span><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#pin"/></svg>2872 E Vineyard Ave, Oxnard, CA 93036</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Follow us</h3>
+          <ul class="footer-list">
+            <li><a href="https://www.instagram.com/Autotechoxnard/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#instagram"/></svg>@autotechoxnard</a></li>
+          </ul>
+        </div>
       </div>
-      <div class="footer-section">
-        <h3>Follow Us</h3>
-        <div class="social-icons">
-          <a href="mailto:autotechofoxnard@gmail.com"><img src="/images/Gmail-Logo.png" alt="Gmail"></a>
-          <a href="https://www.instagram.com/Autotechoxnard/" target="_blank" rel="noopener"><img src="/images/instagram-logo.png" alt="Instagram"></a>
+      <div class="footer-bottom">
+        <span>© 2025 Auto Tech Smog &amp; Repair, Oxnard, CA</span>
+        <div class="badges">
+          <img src="/images/2248.gif" alt="State of California STAR Certified Smog Station" loading="lazy">
+          <img src="/images/snap.jpg" alt="Snap Financing" loading="lazy">
+          <img src="/images/ASE logo.png" alt="ASE Certified" loading="lazy">
         </div>
       </div>
     </div>
-    <div class="smog-badge">
-      <img src="/images/2248.gif" alt="State of California STAR Certified Smog Station" loading="lazy">
-      <img src="/images/snap.jpg" alt="Snap Financing">
-      <img src="/images/ASE logo.png" alt="ASE Certified">
-    </div>
-    <p class="footer-tagline">Family owned &amp; operated, proudly serving Oxnard for over 20 years.</p>
-    <p class="footer-bottom">&copy; 2025 Auto Tech Smog &amp; Repair - Oxnard, CA</p>
   </footer>
 
+  <script src="/script.js"></script>
 </body>
 </html>

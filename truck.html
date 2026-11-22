@@ -5,7 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Clean Truck Check emissions testing in Oxnard, CA. Licensed HD I/M testing for diesel trucks 2013+ at Auto Tech Smog & Repair, a family owned shop.">
   <title>Clean Truck Check - Auto Tech Smog &amp; Repair</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Bitter:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;600&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" type="image/png" href="/favicon-96x96.png">
@@ -25,96 +27,89 @@
 <body>
 
   <!-- Navigation -->
-  <div class="topnav">
-    <div class="logo">
-      <img src="/images/logoauto-removebg-preview.png" alt="Auto Tech Logo">
-      Auto Tech Smog &amp; Repair
-      <a href="tel:8059881923" class="call-btn">Call Us Now</a>
+  <header class="topnav on-dark" id="topnav">
+    <div class="wrap">
+      <a class="logo" href="/index.html">
+        <img src="/images/logoauto-removebg-preview.png" alt="" width="44" height="44">
+        <span>Auto Tech Smog &amp; Repair</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main">
+        <a href="/index.html">Home</a>
+        <a href="/services.html">Services</a>
+        <a href="/smog.html">Smog</a>
+        <a aria-current="page" href="/truck.html">Clean Truck Check</a>
+        <a href="/contact.html">Contact</a>
+        <a href="/special.html">Special Offers</a>
+      </nav>
+      <div class="nav-end">
+        <span class="status" data-status><span class="dot"></span><span class="status-text">Mon–Fri 8 AM–5 PM</span></span>
+        <a href="tel:8059881923" class="btn btn-light btn-sm"><svg class="icon icon-sm" aria-hidden="true"><use href="/images/icons.svg#phone"/></svg>Call us</a>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#menu"/></svg></button>
     </div>
-    <div class="nav-links">
-      <a href="/index.html">Home</a>
-      <a href="/services.html">Services</a>
-      <a href="/smog.html">Smog</a>
-      <a class="active" href="/truck.html">Clean Truck Check</a>
-      <a href="/contact.html">Contact</a>
-      <a href="/special.html">Special Offers</a>
-    </div>
-  </div>
+  </header>
 
-  <!-- Page Hero -->
+  <!-- Page header -->
   <section class="page-hero">
-    <div class="page-hero-content">
-      <h1>Clean Truck Check Program</h1>
+    <div class="wrap">
+      <h1>Clean Truck Check program</h1>
       <p>California HD I/M emissions testing for medium- and heavy-duty diesel trucks</p>
     </div>
   </section>
 
-  <!-- Clean Truck Section -->
-  <section class="truck-info">
-    <div class="truck-container">
-      <p>
-        At <strong>Auto Tech Smog &amp; Repair</strong>, our family owned shop is licensed to perform
-        <strong>Clean Truck Check emissions testing</strong> for diesel trucks.
-        California requires periodic emissions inspections for medium- and heavy-duty trucks to
-        ensure cleaner air and better performance.
-      </p>
+  <!-- Clean Truck info -->
+  <section>
+    <div class="wrap">
+      <p class="lead">At <strong>Auto Tech Smog &amp; Repair</strong>, our family owned shop is licensed to perform <strong>Clean Truck Check emissions testing</strong> for diesel trucks. California requires periodic emissions inspections for medium- and heavy-duty trucks to ensure cleaner air and better performance.</p>
 
-      <div class="truck-points">
-        <div class="point combined">
-          <h3>HD I/M Program</h3>
-          <p>
-            We offer California&rsquo;s Heavy-Duty Vehicle Inspection and Maintenance (HD I/M) program - a
-            regulation by the California Air Resources Board (CARB) that ensures heavy-duty vehicle emissions
-            control systems function properly through periodic testing.
-          </p>
-          <p style="margin-top: 14px;">
-            <strong>Eligible vehicles:</strong> Diesel trucks from <strong>2013 or newer</strong> with a
-            gross vehicle weight rating of <strong>14,000 lbs or more</strong>.
-          </p>
-
-          <h3 style="margin-top: 22px;">Schedule Your Testing</h3>
-          <p>
-            Services available at our shop or conveniently <strong>at your location</strong>.
-            Call us today for pricing and to schedule your testing!
-          </p>
-
-          <div style="margin-top: 24px; text-align: center;">
-            <a href="tel:8059881923" class="btn-primary">Call Us Now</a>
-          </div>
-
-          <div class="logo-bottom">
-            <img src="/images/cleantruckcheck-removebg-preview.png" alt="Clean Truck Check Logo">
-          </div>
+      <div class="point feature">
+        <div>
+          <h3>HD I/M program</h3>
+          <p>We offer California’s Heavy-Duty Vehicle Inspection and Maintenance (HD I/M) program, a regulation by the California Air Resources Board (CARB) that ensures heavy-duty vehicle emissions control systems function properly through periodic testing.</p>
+          <p><strong>Eligible vehicles:</strong> diesel trucks from <strong>2013 or newer</strong> with a gross vehicle weight rating of <strong>14,000 lbs or more</strong>.</p>
+          <h3>Schedule your testing</h3>
+          <p>Services available at our shop or <strong>at your location</strong>. Call us for pricing and to schedule your testing.</p>
+          <a href="tel:8059881923" class="btn btn-primary"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#phone"/></svg>Call (805) 988-1923</a>
         </div>
+        <div class="feature-mark"><img src="/images/cleantruckcheck-removebg-preview.png" alt="Clean Truck Check"></div>
       </div>
     </div>
   </section>
 
   <!-- Footer -->
   <footer class="site-footer" id="contact">
-    <div class="footer-container">
-      <div class="footer-section">
-        <h3>Contact</h3>
-        <p><strong>Phone:</strong> (805) 988-1923</p>
-        <p><strong>Email:</strong> <a href="mailto:autotechofoxnard@gmail.com">autotechofoxnard@gmail.com</a></p>
-        <p><strong>Address:</strong> 2872 E Vineyard Ave, Oxnard, CA 93036</p>
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="logo" href="/index.html"><img src="/images/logoauto-removebg-preview.png" alt="" width="44" height="44"><span>Auto Tech Smog &amp; Repair</span></a>
+          <p>Family owned and operated, proudly serving Oxnard for over 20 years</p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul class="footer-list">
+            <li><a href="tel:8059881923"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#phone"/></svg>(805) 988-1923</a></li>
+            <li><a href="mailto:autotechofoxnard@gmail.com"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#mail"/></svg>autotechofoxnard@gmail.com</a></li>
+            <li><span><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#pin"/></svg>2872 E Vineyard Ave, Oxnard, CA 93036</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Follow us</h3>
+          <ul class="footer-list">
+            <li><a href="https://www.instagram.com/Autotechoxnard/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#instagram"/></svg>@autotechoxnard</a></li>
+          </ul>
+        </div>
       </div>
-      <div class="footer-section">
-        <h3>Follow Us</h3>
-        <div class="social-icons">
-          <a href="mailto:autotechofoxnard@gmail.com"><img src="/images/Gmail-Logo.png" alt="Gmail"></a>
-          <a href="https://www.instagram.com/Autotechoxnard/" target="_blank" rel="noopener"><img src="/images/instagram-logo.png" alt="Instagram"></a>
+      <div class="footer-bottom">
+        <span>© 2025 Auto Tech Smog &amp; Repair, Oxnard, CA</span>
+        <div class="badges">
+          <img src="/images/2248.gif" alt="State of California STAR Certified Smog Station" loading="lazy">
+          <img src="/images/snap.jpg" alt="Snap Financing" loading="lazy">
+          <img src="/images/ASE logo.png" alt="ASE Certified" loading="lazy">
         </div>
       </div>
     </div>
-    <div class="smog-badge">
-      <img src="/images/2248.gif" alt="State of California STAR Certified Smog Station" loading="lazy">
-      <img src="/images/snap.jpg" alt="Snap Financing">
-      <img src="/images/ASE logo.png" alt="ASE Certified">
-    </div>
-    <p class="footer-tagline">Family owned &amp; operated, proudly serving Oxnard for over 20 years.</p>
-    <p class="footer-bottom">&copy; 2025 Auto Tech Smog &amp; Repair - Oxnard, CA</p>
   </footer>
 
+  <script src="/script.js"></script>
 </body>
 </html>
