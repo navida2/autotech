@@ -306,7 +306,7 @@ a.service-card:hover h3 .icon { color: var(--text); transform: translateX(2px); 
 .badges { display: flex; align-items: center; gap: 24px; }
 .badges img { height: 48px; width: auto; border-radius: 4px; }
 
-/* ---------- Instagram popup (homepage, delayed) ---------- */
+/* ---------- Promo popup (homepage) ---------- */
 .popup-overlay {
   position: fixed; inset: 0; z-index: 1000;
   display: flex; align-items: center; justify-content: center; padding: 24px;
@@ -329,8 +329,9 @@ a.service-card:hover h3 .icon { color: var(--text); transform: translateX(2px); 
 .popup-header span { font-size: 13px; color: var(--on-dark-2); }
 .popup-close { width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; border: 0; border-radius: var(--r-control); background: rgba(255, 255, 255, 0.08); color: var(--on-dark); cursor: pointer; transition: background-color var(--fast) var(--ease); }
 .popup-close:hover { background: rgba(255, 255, 255, 0.16); }
-.popup-reel { flex: 1; background: #000; overflow: hidden; }
-.popup-reel iframe { display: block; width: 100%; height: 540px; border: 0; }
+.popup-modal-photo { max-width: 460px; }
+.popup-photo { flex: 1; min-height: 0; background: #5a0d12; display: flex; justify-content: center; }
+.popup-photo img { display: block; width: 100%; height: auto; max-height: calc(92vh - 110px); object-fit: contain; }
 .popup-footer { display: flex; border-top: 1px solid var(--hairline); }
 .popup-footer a, .popup-footer button { flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; height: 48px; font: 500 14px/1 var(--font-body); text-decoration: none; background: none; border: 0; cursor: pointer; transition: background-color var(--fast) var(--ease); }
 .popup-footer a { color: var(--text); border-right: 1px solid var(--hairline); }
@@ -415,5 +416,5 @@ a.service-card:hover h3 .icon { color: var(--text); transform: translateX(2px); 
   .footer-top { grid-template-columns: 1fr; gap: 32px; }
   .footer-bottom { flex-direction: column-reverse; align-items: flex-start; }
   .badges img { height: 40px; }
-  .popup-reel iframe { height: 480px; }
+
 }

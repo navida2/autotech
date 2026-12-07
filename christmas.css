@@ -1,0 +1,75 @@
+/* =========================================================
+   Seasonal theme: Christmas
+   Everything is scoped to html.xmas, which christmas.js adds only
+   during the season (see SEASON in christmas.js). Outside those dates
+   this file does nothing. To retire the theme early, remove the two
+   christmas.* lines from each page's <head>.
+   ========================================================= */
+
+html.xmas {
+  /* Festive red replaces the orange accent; 6.4:1 with white text (WCAG AA) */
+  --accent:       #b3261e;
+  --accent-hover: #8f1d17;
+  --xmas-gold:    #e2b65c;
+  --xmas-green:   #1f6b45;
+}
+
+/* ---------- Announcement bar ---------- */
+.xmas-bar {
+  position: relative;
+  background: var(--accent);
+  color: #fff;
+  font-size: 14px;
+  line-height: 1.4;
+  text-align: center;
+  padding: 10px 16px;
+}
+.xmas-bar b { font-weight: 500; color: #fff; }
+.xmas-bar a { color: #fff; text-underline-offset: 3px; white-space: nowrap; }
+.xmas-bar a:hover { text-decoration-thickness: 2px; }
+.xmas-bar .xmas-star { display: inline-block; width: 14px; height: 14px; margin-right: 6px; vertical-align: -2px; fill: var(--xmas-gold); }
+
+/* ---------- String lights under the nav ---------- */
+html.xmas .topnav::after {
+  content: '';
+  position: absolute; left: 0; right: 0; bottom: -7px; height: 12px;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 12px 6px, #ff5a4f 0 3.5px, transparent 4.5px),
+    radial-gradient(circle at 36px 6px, var(--xmas-gold) 0 3.5px, transparent 4.5px),
+    radial-gradient(circle at 60px 6px, #4cc38a 0 3.5px, transparent 4.5px),
+    radial-gradient(circle at 84px 6px, #7cc4ff 0 3.5px, transparent 4.5px),
+    linear-gradient(rgba(243, 241, 236, 0.25), rgba(243, 241, 236, 0.25));
+  background-size: 96px 12px, 96px 12px, 96px 12px, 96px 12px, 100% 1px;
+  background-repeat: repeat-x;
+  background-position: 0 0, 0 0, 0 0, 0 0, 0 2px;
+  filter: drop-shadow(0 0 3px rgba(255, 220, 150, 0.55));
+  animation: xmas-twinkle 2.4s ease-in-out infinite alternate;
+}
+html.xmas .topnav.open::after { display: none; }
+@keyframes xmas-twinkle { from { opacity: 0.7; } to { opacity: 1; } }
+
+/* ---------- Snow (canvas injected into heroes) ---------- */
+.xmas-snow {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+}
+html.xmas .page-hero { position: relative; overflow: hidden; }
+html.xmas .page-hero > .wrap,
+html.xmas .hero > .wrap { position: relative; z-index: 1; }
+
+/* ---------- Small touches ---------- */
+html.xmas .nav-links a[aria-current="page"]::after { background: var(--xmas-gold); }
+html.xmas .hero h1 { text-shadow: 0 2px 24px rgba(10, 18, 32, 0.4); }
+.xmas-footer-note { color: var(--xmas-gold); }
+
+/* ---------- Respect user preferences ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html.xmas .topnav::after { animation: none; opacity: 1; }
+  .xmas-snow { display: none; }
+}
+@media print {
+  .xmas-bar, .xmas-snow { display: none !important; }
+  html.xmas .topnav::after { display: none; }
+}

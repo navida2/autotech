@@ -9,6 +9,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;600&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
+  <!-- Seasonal theme: self-activates Nov 28 – Jan 1 -->
+  <link rel="stylesheet" href="/christmas.css">
+  <script src="/christmas.js"></script>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" type="image/png" href="/favicon-96x96.png">
   <link rel="shortcut icon" href="/favicon.ico">
@@ -215,18 +218,18 @@
     </div>
   </footer>
 
-  <!-- Instagram popup: opens once per visit, after the visitor scrolls past the hero -->
+  <!-- Promo popup: opens once per visit, shortly after the page loads -->
   <div class="popup-overlay" id="promoPopup" role="dialog" aria-modal="true" aria-labelledby="popupTitle" hidden>
-    <div class="popup-modal">
+    <div class="popup-modal popup-modal-photo">
       <div class="popup-header">
-        <div><b id="popupTitle">Auto Tech Smog &amp; Repair</b><span>Check us out on Instagram</span></div>
+        <div><b id="popupTitle">Christmas Giveaway</b><span>3 $100 gift cards, Dec 1 – Dec 22</span></div>
         <button class="popup-close" data-close aria-label="Close"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#x"/></svg></button>
       </div>
-      <div class="popup-reel">
-        <iframe id="popupReelFrame" scrolling="no" allowfullscreen title="Auto Tech Instagram reel"></iframe>
+      <div class="popup-photo">
+        <img src="/images/christmas-giveaway.webp" width="1824" height="2231" alt="Auto Tech Christmas Giveaway: we're giving away three $100 gift cards. Anyone who comes in for repairs or maintenance Dec 1 – Dec 22 is entered. Winners announced Dec 23.">
       </div>
       <div class="popup-footer">
-        <a href="https://www.instagram.com/Autotechoxnard/" target="_blank" rel="noopener" id="popupIgLink"><svg class="icon icon-sm" aria-hidden="true"><use href="/images/icons.svg#instagram"/></svg>View on Instagram</a>
+        <a href="/contact.html"><svg class="icon icon-sm" aria-hidden="true"><use href="/images/icons.svg#phone"/></svg>Book a visit</a>
         <button data-close>Close</button>
       </div>
     </div>

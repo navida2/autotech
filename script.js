@@ -67,42 +67,18 @@
 
 /* =========================
    PROMO POPUP
-   Once per visit, and only after the visitor has scrolled past the hero,
-   so the first thing people see is the shop, not a modal.
+   Shows the promo photo once per visit, shortly after the page loads.
 ========================= */
 (function () {
   const overlay = document.getElementById('promoPopup');
-  const hero = document.getElementById('hero');
-  if (!overlay || !hero) return;
-
-  const reelFrame = document.getElementById('popupReelFrame');
-  const igLink = document.getElementById('popupIgLink');
-
-  // Instagram reels to pick randomly from - add new ones here
-  const REELS = [
-    'DXiAAQMkhFP',
-    'DZao_ZEy8lY'
-  ];
+  if (!overlay) return;
 
   try { if (sessionStorage.getItem('promoShown')) return; } catch (e) {}
-
-  // Pick a random reel, different from last time when possible
-  function randomReel() {
-    let last = null;
-    try { last = localStorage.getItem('promoReelId'); } catch (e) {}
-    const pool = REELS.length > 1 ? REELS.filter(id => id !== last) : REELS;
-    const id = pool[Math.floor(Math.random() * pool.length)];
-    try { localStorage.setItem('promoReelId', id); } catch (e) {}
-    return id;
-  }
 
   let lastFocus = null;
 
   function openPopup() {
     try { sessionStorage.setItem('promoShown', '1'); } catch (e) {}
-    const id = randomReel();
-    reelFrame.src = 'https://www.instagram.com/reel/' + id + '/embed/';
-    igLink.href = 'https://www.instagram.com/reel/' + id + '/';
     lastFocus = document.activeElement;
     overlay.hidden = false;
     requestAnimationFrame(function () {
@@ -115,10 +91,7 @@
   function closePopup() {
     overlay.classList.remove('active');
     document.removeEventListener('keydown', onKey);
-    setTimeout(function () {
-      overlay.hidden = true;
-      reelFrame.src = 'about:blank';   // stops the video
-    }, 300);
+    setTimeout(function () { overlay.hidden = true; }, 300);
     if (lastFocus) lastFocus.focus();
   }
 
@@ -128,12 +101,8 @@
     if (e.target === overlay || e.target.closest('[data-close]')) closePopup();
   });
 
-  const observer = new IntersectionObserver(function (entries) {
-    const entry = entries[0];
-    if (!entry.isIntersecting && entry.boundingClientRect.bottom < 0) {
-      observer.disconnect();
-      openPopup();
-    }
-  });
-  observer.observe(hero);
+  // Open a moment after the page has loaded
+  function scheduleOpen() { setTimeout(openPopup, 800); }
+  if (document.readyState === 'complete') scheduleOpen();
+  else window.addEventListener('load', scheduleOpen);
 })();
