@@ -73,9 +73,18 @@
   const overlay = document.getElementById('promoPopup');
   if (!overlay) return;
 
-  try { if (sessionStorage.getItem('promoShown')) return; } catch (e) {}
+  let alreadyShown = false;
+  try { alreadyShown = !!sessionStorage.getItem('promoShown'); } catch (e) {}
 
   let lastFocus = null;
+
+  // Any element with data-open-promo reopens the popup on demand
+  document.addEventListener('click', function (e) {
+    const trigger = e.target.closest('[data-open-promo]');
+    if (!trigger) return;
+    e.preventDefault();
+    openPopup();
+  });
 
   function openPopup() {
     try { sessionStorage.setItem('promoShown', '1'); } catch (e) {}
@@ -103,6 +112,7 @@
 
   // Open a moment after the page has loaded
   function scheduleOpen() { setTimeout(openPopup, 800); }
+  if (alreadyShown) return;
   if (document.readyState === 'complete') scheduleOpen();
   else window.addEventListener('load', scheduleOpen);
 })();
