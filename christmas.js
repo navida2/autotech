@@ -41,7 +41,7 @@
     bar.className = 'xmas-bar';
     bar.setAttribute('role', 'note');
     bar.innerHTML = giveawayOn
-      ? '<p>' + STAR_SVG + '<b>Christmas Giveaway</b> · Service your car by Dec 22 for a chance to win one of three $100 gift cards</p><a href="/contact.html">Book a visit</a>'
+      ? '<p>' + STAR_SVG + '<b>Christmas Giveaway</b> · Service your car by Dec 22 for a chance to win one of three $100 gift cards</p><a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3tMew4-Xx1PrBWq_5hpeet3kzyon5jjxOlLIustRiNulAa8hkGm3tvKrdaL33B3f98LpLAB7VQ?gv=true" target="_blank" rel="noopener">Book a visit</a>'
       : '<p>' + STAR_SVG + '<b>Happy holidays</b> from our family to yours. Thanks for trusting Auto Tech this year!</p>';
     nav.parentNode.insertBefore(bar, nav);
   }
